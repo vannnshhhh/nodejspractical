@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>New Course</title>
+  </head>
+  <body>
+    <h2>Create Course</h2>
+
+    <form method="POST" action="/courses">
+      <input name="courseName" placeholder="Course Name" required />
+      <input name="price" placeholder="Price" required />
+      <input name="image" placeholder="Image URL" required />
+      <input name="duration" placeholder="Duration" required />
+      <input name="courseStartDate" type="date" required />
+
+      <button>Create</button>
+    </form>
+
+    <a href="/courses">Back</a>
+  </body>
+</html>

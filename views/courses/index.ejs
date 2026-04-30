@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Courses</title>
+</head>
+<body>
+
+  <h2>Courses</h2>
+
+  <% if (user) { %>
+    <p>Welcome, <%= user.email %></p>
+    <a href="/logout">Logout</a>
+  <% } %>
+
+  <br><br>
+
+  <a href="/courses/new">➕ Add Course</a>
+
+  <hr>
+
+  <% courses.forEach(c => { %>
+    <div style="border:1px solid black; margin:10px; padding:10px;">
+      <h3><%= c.courseName %></h3>
+
+      <a href="/courses/<%= c._id %>">View</a> |
+      <a href="/courses/<%= c._id %>/edit">Edit</a> |
+      <a href="/courses/<%= c._id %>/delete">Delete</a>
+    </div>
+  <% }) %>
+
+</body>
+</html>
